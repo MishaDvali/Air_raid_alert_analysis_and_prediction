@@ -15,7 +15,7 @@ The pipeline currently does all of the following:
 - creates local, neighbor-based, national, rolling-prior, and calendar features
 - trains one shared logistic regression classifier
 - evaluates the model on a held-out time period
-- generates figures and writes summary metrics to [results.json](</C:/Users/md180/OneDrive/Документы/New project/results.json>)
+- generates figures and writes summary metrics to [results.json](</C:/Users/md180/OneDrive/Документы/New project/outputs/baseline/results.json>)
 
 Main code files:
 
@@ -95,9 +95,9 @@ Figures:
 
 Supporting files:
 
-- [results.json](</C:/Users/md180/OneDrive/Документы/New project/results.json>)
+- [results.json](</C:/Users/md180/OneDrive/Документы/New project/outputs/baseline/results.json>)
 - [README.md](</C:/Users/md180/OneDrive/Документы/New project/README.md>)
-- [NEIGHBORS_REVIEW.md](</C:/Users/md180/OneDrive/Документы/New project/NEIGHBORS_REVIEW.md>)
+- [NEIGHBORS_REVIEW.md](</C:/Users/md180/OneDrive/Документы/New project/docs/NEIGHBORS_REVIEW.md>)
 
 ## How To Confirm The Results
 
@@ -120,7 +120,7 @@ Quick data sanity checks:
    - the latest kept Kyiv-time start should be `2025-10-31 23:04:52+02:00`
 3. Confirm adjacency consistency:
    - the code validation reports no adjacency errors
-   - see [NEIGHBORS_REVIEW.md](</C:/Users/md180/OneDrive/Документы/New project/NEIGHBORS_REVIEW.md>) for the direct-neighbor list
+   - see [NEIGHBORS_REVIEW.md](</C:/Users/md180/OneDrive/Документы/New project/docs/NEIGHBORS_REVIEW.md>) for the direct-neighbor list
 
 Practical model check:
 

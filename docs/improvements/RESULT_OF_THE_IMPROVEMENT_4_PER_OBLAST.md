@@ -38,4 +38,4 @@ Before excluding regions, measure how the current Version 2 setup behaves separa
 
 ## Artifact
 
-- [per_oblast_metrics_version2.csv](</C:/Users/md180/OneDrive/Документы/New project/per_oblast_metrics_version2.csv>)
+- [per_oblast_metrics_version2.csv](</C:/Users/md180/OneDrive/Документы/New project/outputs/experiments/per_oblast_metrics_version2.csv>)
