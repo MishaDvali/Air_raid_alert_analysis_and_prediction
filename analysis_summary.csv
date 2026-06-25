@@ -1,0 +1,14 @@
+metric,value
+cleaned_oblast_alerts,64677
+total_alert_minutes,5152892
+median_alert_duration_minutes,40.4
+p90_alert_duration_minutes,182.0
+covered_oblasts,25
+covered_period_start,2022-03-15 18:10:34+02:00
+covered_period_end,2025-10-31 23:04:52+02:00
+most_common_alert_start_hour,12:00
+most_common_alert_start_weekday,Thursday
+peak_daily_alert_count,189 on 2022-08-24
+peak_monthly_alert_count,2209 in 2024-03-01
+mean_daily_alert_count,48.78
+mean_daily_alert_minutes,3886.04

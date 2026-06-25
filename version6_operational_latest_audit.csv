@@ -1,0 +1,12 @@
+metric,value
+projection_note,All alert levels with an oblast label are projected to oblast-level events and deduplicated on oblast/start/end.
+total_rows_in_raw_csv,273274
+rows_with_oblast_label,273274
+projected_rows_before_dedup,273274
+projected_rows_after_dedup,140199
+covered_oblasts,25
+covered_period_start,2022-03-15 18:10:34+02:00
+covered_period_end,2026-06-24 03:20:40+03:00
+freq_minutes,30
+target_horizon_hours,3
+level_mix_before_dedup,"{'oblast': 130055, 'raion': 107897, 'hromada': 35322}"

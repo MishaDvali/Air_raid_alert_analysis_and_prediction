@@ -1,0 +1,2 @@
+target_region,train_rows,test_rows,feature_count,threshold,positive_rate_train,positive_rate_test,roc_auc,pr_auc,precision_at_threshold,recall_at_threshold,f1_at_threshold
+Ternopilska oblast::Ternopilskyi raion,40845.0,2599.0,61.0,0.15,0.06103562247521117,0.051943055021161984,0.5909541847041847,0.1133135518256102,0.10954063604240283,0.22962962962962963,0.14832535885167464

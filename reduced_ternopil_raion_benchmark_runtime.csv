@@ -1,0 +1,7 @@
+stage,runtime_seconds
+load_and_backfill,6.938109899994743
+regional_series_construction,6.339404300000751
+feature_matrix_construction,13.474657700004173
+model_fit_and_threshold_tuning,45.76051759999973
+metrics_packaging,0.03912210000271443
+total_benchmark,72.55181160000211

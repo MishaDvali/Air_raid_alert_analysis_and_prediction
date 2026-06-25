@@ -1,0 +1,10 @@
+metric,value
+history_start,2024-01-01 00:00:00+02:00
+pilot_oblast,Ternopilska oblast
+pilot_target_region,Ternopilska oblast::Ternopilskyi raion
+mapped_raion_count,118
+combined_event_rows,450306
+observed_raion_rows,74054
+synthetic_backfill_rows,376252
+synthetic_weight,0.35
+combined_unique_regions,118

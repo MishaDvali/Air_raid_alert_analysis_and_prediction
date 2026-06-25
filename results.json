@@ -1,0 +1,35 @@
+{
+  "audit": {
+    "total_rows": "273274",
+    "oblast_rows_before_dedup": "130055",
+    "oblast_rows_after_dedup": "65134",
+    "rows_after_cutoff": "64677",
+    "unique_oblasts": "['Cherkaska oblast', 'Chernihivska oblast', 'Chernivetska oblast', 'Dnipropetrovska oblast', 'Donetska oblast', 'Ivano-Frankivska oblast', 'Kharkivska oblast', 'Khersonska oblast', 'Khmelnytska oblast', 'Kirovohradska oblast', 'Kyiv City', 'Kyivska oblast', 'Luhanska oblast', 'Lvivska oblast', 'Mykolaivska oblast', 'Odeska oblast', 'Poltavska oblast', 'Rivnenska oblast', 'Sumska oblast', 'Ternopilska oblast', 'Vinnytska oblast', 'Volynska oblast', 'Zakarpatska oblast', 'Zaporizka oblast', 'Zhytomyrska oblast']",
+    "min_started_kyiv": "2022-03-15 18:10:34+02:00",
+    "max_started_kyiv": "2025-10-31 23:04:52+02:00",
+    "adjacency_errors": "[]",
+    "rows_dropped_non_oblast": "143219"
+  },
+  "logistic_regression_metrics": {
+    "train_rows": 741125.0,
+    "test_rows": 36625.0,
+    "positive_rate_train": 0.08117658964412211,
+    "positive_rate_test": 0.038334470989761095,
+    "roc_auc": 0.7633271630957671,
+    "pr_auc": 0.13971386266373068,
+    "precision_at_0_5": 0.13678618857901725,
+    "recall_at_0_5": 0.44017094017094016,
+    "f1_at_0_5": 0.20871327254305977
+  },
+  "stronger_model_metrics": {
+    "train_rows": 741125.0,
+    "test_rows": 36625.0,
+    "positive_rate_train": 0.08117658964412211,
+    "positive_rate_test": 0.038334470989761095,
+    "roc_auc": 0.8086894303781956,
+    "pr_auc": 0.19871875450954407,
+    "precision_at_0_5": 0.14609310058187863,
+    "recall_at_0_5": 0.5007122507122507,
+    "f1_at_0_5": 0.2261904761904762
+  }
+}
