@@ -11,14 +11,18 @@ def main() -> None:
     root = Path(__file__).resolve().parent
     data_path = root / "data" / "official_data_en.csv"
     figures_dir = root / "figures"
+    analysis_dir = root / "outputs" / "analysis"
+    docs_dir = root / "docs"
+    analysis_dir.mkdir(parents=True, exist_ok=True)
+    docs_dir.mkdir(parents=True, exist_ok=True)
 
     artifacts = run_analysis(data_path, figures_dir)
-    artifacts.summary.to_csv(root / "analysis_summary.csv", index=False)
-    artifacts.lag_autocorrelation.to_csv(root / "analysis_autocorrelation.csv", index=False)
-    artifacts.oblast_summary.to_csv(root / "analysis_oblast_summary.csv", index=False)
+    artifacts.summary.to_csv(analysis_dir / "analysis_summary.csv", index=False)
+    artifacts.lag_autocorrelation.to_csv(analysis_dir / "analysis_autocorrelation.csv", index=False)
+    artifacts.oblast_summary.to_csv(analysis_dir / "analysis_oblast_summary.csv", index=False)
 
     report = build_report(artifacts)
-    (root / "DATA_ANALYSIS_REPORT.md").write_text(report, encoding="utf-8")
+    (docs_dir / "DATA_ANALYSIS_REPORT.md").write_text(report, encoding="utf-8")
 
     print("=== ANALYSIS SUMMARY ===")
     print(artifacts.summary.to_string(index=False))
@@ -47,9 +51,9 @@ That makes the forecasting task more credible, because the model is no longer tr
 
 The key descriptive outputs are saved in:
 
-- [analysis_summary.csv](</C:/Users/md180/OneDrive/Документы/New project/analysis_summary.csv>)
-- [analysis_autocorrelation.csv](</C:/Users/md180/OneDrive/Документы/New project/analysis_autocorrelation.csv>)
-- [analysis_oblast_summary.csv](</C:/Users/md180/OneDrive/Документы/New project/analysis_oblast_summary.csv>)
+- [analysis_summary.csv](</C:/Users/md180/OneDrive/Документы/New project/outputs/analysis/analysis_summary.csv>)
+- [analysis_autocorrelation.csv](</C:/Users/md180/OneDrive/Документы/New project/outputs/analysis/analysis_autocorrelation.csv>)
+- [analysis_oblast_summary.csv](</C:/Users/md180/OneDrive/Документы/New project/outputs/analysis/analysis_oblast_summary.csv>)
 
 The visual analysis artifacts are:
 

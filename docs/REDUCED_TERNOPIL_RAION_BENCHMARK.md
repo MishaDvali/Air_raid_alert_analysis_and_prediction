@@ -65,9 +65,9 @@ The history window starts at `2024-01-01` and keeps the existing `30-minute` sna
 
 ## Artifacts
 
-- [reduced_raion_history_summary.csv](</C:/Users/md180/OneDrive/Документы/New project/reduced_raion_history_summary.csv>)
-- [reduced_ternopil_raion_benchmark_metrics.csv](</C:/Users/md180/OneDrive/Документы/New project/reduced_ternopil_raion_benchmark_metrics.csv>)
-- [reduced_ternopil_raion_benchmark_runtime.csv](</C:/Users/md180/OneDrive/Документы/New project/reduced_ternopil_raion_benchmark_runtime.csv>)
-- [reduced_ternopil_raion_benchmark_comparison.csv](</C:/Users/md180/OneDrive/Документы/New project/reduced_ternopil_raion_benchmark_comparison.csv>)
-- [reduced_ternopil_raion_benchmark_parameters.csv](</C:/Users/md180/OneDrive/Документы/New project/reduced_ternopil_raion_benchmark_parameters.csv>)
-- [REDUCED_TERNOPIL_RAION_BENCHMARK.md](</C:/Users/md180/OneDrive/Документы/New project/REDUCED_TERNOPIL_RAION_BENCHMARK.md>)
+- [reduced_raion_history_summary.csv](</C:/Users/md180/OneDrive/Документы/New project/outputs/raion_pilot/reduced_raion_history_summary.csv>)
+- [reduced_ternopil_raion_benchmark_metrics.csv](</C:/Users/md180/OneDrive/Документы/New project/outputs/raion_pilot/reduced_ternopil_raion_benchmark_metrics.csv>)
+- [reduced_ternopil_raion_benchmark_runtime.csv](</C:/Users/md180/OneDrive/Документы/New project/outputs/raion_pilot/reduced_ternopil_raion_benchmark_runtime.csv>)
+- [reduced_ternopil_raion_benchmark_comparison.csv](</C:/Users/md180/OneDrive/Документы/New project/outputs/raion_pilot/reduced_ternopil_raion_benchmark_comparison.csv>)
+- [reduced_ternopil_raion_benchmark_parameters.csv](</C:/Users/md180/OneDrive/Документы/New project/outputs/raion_pilot/reduced_ternopil_raion_benchmark_parameters.csv>)
+- [REDUCED_TERNOPIL_RAION_BENCHMARK.md](</C:/Users/md180/OneDrive/Документы/New project/docs/REDUCED_TERNOPIL_RAION_BENCHMARK.md>)

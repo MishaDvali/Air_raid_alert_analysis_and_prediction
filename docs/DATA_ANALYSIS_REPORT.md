@@ -16,9 +16,9 @@ That makes the forecasting task more credible, because the model is no longer tr
 
 The key descriptive outputs are saved in:
 
-- [analysis_summary.csv](</C:/Users/md180/OneDrive/Документы/New project/analysis_summary.csv>)
-- [analysis_autocorrelation.csv](</C:/Users/md180/OneDrive/Документы/New project/analysis_autocorrelation.csv>)
-- [analysis_oblast_summary.csv](</C:/Users/md180/OneDrive/Документы/New project/analysis_oblast_summary.csv>)
+- [analysis_summary.csv](</C:/Users/md180/OneDrive/Документы/New project/outputs/analysis/analysis_summary.csv>)
+- [analysis_autocorrelation.csv](</C:/Users/md180/OneDrive/Документы/New project/outputs/analysis/analysis_autocorrelation.csv>)
+- [analysis_oblast_summary.csv](</C:/Users/md180/OneDrive/Документы/New project/outputs/analysis/analysis_oblast_summary.csv>)
 
 The visual analysis artifacts are:
 

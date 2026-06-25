@@ -54,6 +54,12 @@ def build_hgb_estimator() -> HistGradientBoostingClassifier:
 def main() -> None:
     root = Path(__file__).resolve().parent
     data_path = root / "data" / "official_data_en.csv"
+    experiments_dir = root / "outputs" / "experiments"
+    docs_dir = root / "docs"
+    improvements_dir = docs_dir / "improvements"
+    experiments_dir.mkdir(parents=True, exist_ok=True)
+    docs_dir.mkdir(parents=True, exist_ok=True)
+    improvements_dir.mkdir(parents=True, exist_ok=True)
 
     hourly_artifacts = run_pipeline(data_path, target_horizon_hours=3, freq_minutes=60)
     halfhour_artifacts = run_pipeline(data_path, target_horizon_hours=3, freq_minutes=30)
@@ -101,16 +107,16 @@ def main() -> None:
     )
 
     summary = pd.DataFrame(candidates).sort_values(["test_pr_auc", "test_f1"], ascending=[False, False])
-    summary.to_csv(root / "version6_experiment_summary.csv", index=False)
+    summary.to_csv(experiments_dir / "version6_experiment_summary.csv", index=False)
 
     reference = next(row for row in candidates if row["name"] == "v4_reference")
     best = summary.iloc[0].to_dict()
-    write_report(root / "RESULT_OF_THE_IMPROVEMENT_10_VERSION6.md", reference, best, summary)
+    write_report(improvements_dir / "RESULT_OF_THE_IMPROVEMENT_10_VERSION6.md", reference, best, summary)
 
     if best["name"] != "v4_reference" and best["test_pr_auc"] > reference["test_pr_auc"] and best["test_f1"] >= reference["test_f1"]:
-        write_version6(root / "VERSION_6.md", reference, best, summary)
+        write_version6(docs_dir / "VERSION_6.md", reference, best, summary)
 
-    update_experiment_log(root)
+    update_experiment_log(docs_dir)
 
 
 def evaluate_config(name: str, artifacts, feature_columns: list[str], use_recency_weights: bool) -> dict[str, float | int | str]:
@@ -185,8 +191,8 @@ Winning candidate: `{best["name"]}`
     path.write_text(body, encoding="utf-8")
 
 
-def update_experiment_log(root: Path) -> None:
-    log_path = root / "EXPERIMENT_LOG.md"
+def update_experiment_log(docs_dir: Path) -> None:
+    log_path = docs_dir / "EXPERIMENT_LOG.md"
     text = log_path.read_text(encoding="utf-8")
     if "## Version 6" in text:
         return
@@ -195,7 +201,7 @@ def update_experiment_log(root: Path) -> None:
 ## Version 6
 
 - Improvement 10: final round testing better seasonality, 30-minute snapshots, and recency-weighted training.
-- See `version6_experiment_summary.csv` and `RESULT_OF_THE_IMPROVEMENT_10_VERSION6.md` for the exact comparisons.
+- See `outputs/experiments/version6_experiment_summary.csv` and `docs/improvements/RESULT_OF_THE_IMPROVEMENT_10_VERSION6.md` for the exact comparisons.
 """
     log_path.write_text(text, encoding="utf-8")
 

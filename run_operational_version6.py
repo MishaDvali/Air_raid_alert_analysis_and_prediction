@@ -49,6 +49,10 @@ def build_hgb_estimator() -> HistGradientBoostingClassifier:
 def main() -> None:
     root = Path(__file__).resolve().parent
     data_path = root / "data" / "official_data_en.csv"
+    operational_dir = root / "outputs" / "operational"
+    docs_dir = root / "docs"
+    operational_dir.mkdir(parents=True, exist_ok=True)
+    docs_dir.mkdir(parents=True, exist_ok=True)
 
     artifacts = run_pipeline_operational(data_path, target_horizon_hours=3, freq_minutes=30)
     model = fit_full_model(
@@ -68,13 +72,13 @@ def main() -> None:
     )
     audit_df = build_operational_audit_df(artifacts.audit)
 
-    audit_df.to_csv(root / "version6_operational_latest_audit.csv", index=False)
-    latest_scores.to_csv(root / "version6_operational_latest_scores.csv", index=False)
-    model.feature_importance.head(30).to_csv(root / "version6_operational_feature_importance_top30.csv", index=False)
-    save_model_pickle(model, root / "version6_operational_latest_model.pkl")
+    audit_df.to_csv(operational_dir / "version6_operational_latest_audit.csv", index=False)
+    latest_scores.to_csv(operational_dir / "version6_operational_latest_scores.csv", index=False)
+    model.feature_importance.head(30).to_csv(operational_dir / "version6_operational_feature_importance_top30.csv", index=False)
+    save_model_pickle(model, operational_dir / "version6_operational_latest_model.pkl")
 
     report = build_report(audit_df, latest_scores, artifacts)
-    (root / "VERSION_6_OPERATIONAL_LATEST.md").write_text(report, encoding="utf-8")
+    (docs_dir / "VERSION_6_OPERATIONAL_LATEST.md").write_text(report, encoding="utf-8")
 
     print("=== VERSION 6 OPERATIONAL LATEST AUDIT ===")
     print(audit_df.to_string(index=False))
@@ -142,11 +146,11 @@ Top 5 oblast risk scores for a new alert start in the next `3` hours:
 
 ## Artifacts
 
-- [VERSION_6_OPERATIONAL_LATEST.md](</C:/Users/md180/OneDrive/Документы/New project/VERSION_6_OPERATIONAL_LATEST.md>)
-- [version6_operational_latest_audit.csv](</C:/Users/md180/OneDrive/Документы/New project/version6_operational_latest_audit.csv>)
-- [version6_operational_latest_scores.csv](</C:/Users/md180/OneDrive/Документы/New project/version6_operational_latest_scores.csv>)
-- [version6_operational_feature_importance_top30.csv](</C:/Users/md180/OneDrive/Документы/New project/version6_operational_feature_importance_top30.csv>)
-- [version6_operational_latest_model.pkl](</C:/Users/md180/OneDrive/Документы/New project/version6_operational_latest_model.pkl>)
+- [VERSION_6_OPERATIONAL_LATEST.md](</C:/Users/md180/OneDrive/Документы/New project/docs/VERSION_6_OPERATIONAL_LATEST.md>)
+- [version6_operational_latest_audit.csv](</C:/Users/md180/OneDrive/Документы/New project/outputs/operational/version6_operational_latest_audit.csv>)
+- [version6_operational_latest_scores.csv](</C:/Users/md180/OneDrive/Документы/New project/outputs/operational/version6_operational_latest_scores.csv>)
+- [version6_operational_feature_importance_top30.csv](</C:/Users/md180/OneDrive/Документы/New project/outputs/operational/version6_operational_feature_importance_top30.csv>)
+- [version6_operational_latest_model.pkl](</C:/Users/md180/OneDrive/Документы/New project/outputs/operational/version6_operational_latest_model.pkl>)
 """
 
 

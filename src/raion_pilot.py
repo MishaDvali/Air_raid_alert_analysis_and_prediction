@@ -510,7 +510,7 @@ def run_ternopil_raion_pilot(csv_path: Path) -> PilotArtifacts:
 
 
 def load_reference_comparison(project_root: Path) -> pd.DataFrame:
-    ref_path = project_root / "version6_experiment_summary.csv"
+    ref_path = project_root / "outputs" / "experiments" / "version6_experiment_summary.csv"
     if ref_path.exists():
         ref = pd.read_csv(ref_path)
         ref_row = ref.loc[ref["name"] == "30min_plus_seasonality"].copy()

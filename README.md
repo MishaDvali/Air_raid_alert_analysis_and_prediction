@@ -25,6 +25,17 @@ This repo addresses that in two parts:
 
 That is important, because this is not only a modeling project. It is also an attempt to understand the structure of the alert process before forecasting it.
 
+## Repository Structure
+
+The repo is organized so the top level stays small:
+
+- `src/`: core pipeline, modeling, plotting, and raion-pilot code
+- `data/`: source dataset and static mappings
+- `figures/`: generated charts used in the reports
+- `docs/`: human-readable reports, version notes, and experiment summaries
+- `outputs/`: generated CSV/JSON/model artifacts grouped by topic
+- root scripts such as `main.py` and `run_*.py`: runnable entrypoints
+
 ## Dataset
 
 Source dataset:
@@ -168,9 +179,9 @@ Latest available oblast scores at **June 24, 2026 03:00 Kyiv time**:
 
 Artifacts:
 
-- [VERSION_6_OPERATIONAL_LATEST.md](</C:/Users/md180/OneDrive/Документы/New project/VERSION_6_OPERATIONAL_LATEST.md>)
-- [version6_operational_latest_scores.csv](</C:/Users/md180/OneDrive/Документы/New project/version6_operational_latest_scores.csv>)
-- [version6_operational_latest_model.pkl](</C:/Users/md180/OneDrive/Документы/New project/version6_operational_latest_model.pkl>)
+- [VERSION_6_OPERATIONAL_LATEST.md](</C:/Users/md180/OneDrive/Документы/New project/docs/VERSION_6_OPERATIONAL_LATEST.md>)
+- [version6_operational_latest_scores.csv](</C:/Users/md180/OneDrive/Документы/New project/outputs/operational/version6_operational_latest_scores.csv>)
+- [version6_operational_latest_model.pkl](</C:/Users/md180/OneDrive/Документы/New project/outputs/operational/version6_operational_latest_model.pkl>)
 
 ## Why Geography Did Not Win
 
@@ -209,10 +220,10 @@ To make the project more than just prediction, I added a descriptive analysis la
 
 Main outputs:
 
-- [DATA_ANALYSIS_REPORT.md](</C:/Users/md180/OneDrive/Документы/New project/DATA_ANALYSIS_REPORT.md>)
-- [analysis_summary.csv](</C:/Users/md180/OneDrive/Документы/New project/analysis_summary.csv>)
-- [analysis_autocorrelation.csv](</C:/Users/md180/OneDrive/Документы/New project/analysis_autocorrelation.csv>)
-- [analysis_oblast_summary.csv](</C:/Users/md180/OneDrive/Документы/New project/analysis_oblast_summary.csv>)
+- [DATA_ANALYSIS_REPORT.md](</C:/Users/md180/OneDrive/Документы/New project/docs/DATA_ANALYSIS_REPORT.md>)
+- [analysis_summary.csv](</C:/Users/md180/OneDrive/Документы/New project/outputs/analysis/analysis_summary.csv>)
+- [analysis_autocorrelation.csv](</C:/Users/md180/OneDrive/Документы/New project/outputs/analysis/analysis_autocorrelation.csv>)
+- [analysis_oblast_summary.csv](</C:/Users/md180/OneDrive/Документы/New project/outputs/analysis/analysis_oblast_summary.csv>)
 
 ### Key descriptive findings
 
@@ -263,10 +274,18 @@ Experiment runners:
 
 Reports:
 
-- [RESULTS.md](</C:/Users/md180/OneDrive/Документы/New project/RESULTS.md>)
-- [VERSION_6.md](</C:/Users/md180/OneDrive/Документы/New project/VERSION_6.md>)
-- [DATA_ANALYSIS_REPORT.md](</C:/Users/md180/OneDrive/Документы/New project/DATA_ANALYSIS_REPORT.md>)
-- [EXPERIMENT_LOG.md](</C:/Users/md180/OneDrive/Документы/New project/EXPERIMENT_LOG.md>)
+- [RESULTS.md](</C:/Users/md180/OneDrive/Документы/New project/docs/RESULTS.md>)
+- [VERSION_6.md](</C:/Users/md180/OneDrive/Документы/New project/docs/VERSION_6.md>)
+- [DATA_ANALYSIS_REPORT.md](</C:/Users/md180/OneDrive/Документы/New project/docs/DATA_ANALYSIS_REPORT.md>)
+- [EXPERIMENT_LOG.md](</C:/Users/md180/OneDrive/Документы/New project/docs/EXPERIMENT_LOG.md>)
+- [VERSION_6_OPERATIONAL_LATEST.md](</C:/Users/md180/OneDrive/Документы/New project/docs/VERSION_6_OPERATIONAL_LATEST.md>)
+
+Selected outputs:
+
+- [baseline/results.json](</C:/Users/md180/OneDrive/Документы/New project/outputs/baseline/results.json>)
+- [experiments/version6_experiment_summary.csv](</C:/Users/md180/OneDrive/Документы/New project/outputs/experiments/version6_experiment_summary.csv>)
+- [raion_pilot/reduced_ternopil_raion_benchmark_metrics.csv](</C:/Users/md180/OneDrive/Документы/New project/outputs/raion_pilot/reduced_ternopil_raion_benchmark_metrics.csv>)
+- [operational/version6_operational_latest_scores.csv](</C:/Users/md180/OneDrive/Документы/New project/outputs/operational/version6_operational_latest_scores.csv>)
 
 ## How To Run
 

@@ -27,7 +27,9 @@ def main() -> None:
 
     data_path = root / "data" / "official_data_en.csv"
     figures_dir = root / "figures"
+    outputs_dir = root / "outputs" / "baseline"
     figures_dir.mkdir(exist_ok=True)
+    outputs_dir.mkdir(parents=True, exist_ok=True)
 
     artifacts = run_pipeline(data_path)
     logistic_artifacts, stronger_artifacts, comparison = compare_models(artifacts.model_table)
@@ -67,7 +69,7 @@ def main() -> None:
     print("\n=== MODEL COMPARISON ===")
     print(comparison.to_string(index=False))
 
-    (root / "results.json").write_text(
+    (outputs_dir / "results.json").write_text(
         json.dumps(
             {
                 "audit": {k: str(v) for k, v in artifacts.audit.items()},
@@ -78,7 +80,7 @@ def main() -> None:
         ),
         encoding="utf-8",
     )
-    (root / "model_comparison.csv").write_text(comparison.to_csv(index=False), encoding="utf-8")
+    (outputs_dir / "model_comparison.csv").write_text(comparison.to_csv(index=False), encoding="utf-8")
 
 
 if __name__ == "__main__":

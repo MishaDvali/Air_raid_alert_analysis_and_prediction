@@ -14,18 +14,22 @@ from src.raion_pilot import (
 def main() -> None:
     root = Path(__file__).resolve().parent
     data_path = root / "data" / "official_data_en.csv"
+    raion_dir = root / "outputs" / "raion_pilot"
+    docs_dir = root / "docs"
+    raion_dir.mkdir(parents=True, exist_ok=True)
+    docs_dir.mkdir(parents=True, exist_ok=True)
     artifacts = run_reduced_ternopil_raion_benchmark(data_path)
 
     artifacts.mapping_df.to_csv(root / "data" / "oblast_to_raions.csv", index=False)
     history_summary_df = build_history_summary(artifacts.mapping_df, artifacts.combined_events, REDUCED_HISTORY_START)
-    history_summary_df.to_csv(root / "reduced_raion_history_summary.csv", index=False)
-    artifacts.pilot_metrics.to_csv(root / "reduced_ternopil_raion_benchmark_metrics.csv", index=False)
-    artifacts.runtime_df.to_csv(root / "reduced_ternopil_raion_benchmark_runtime.csv", index=False)
-    artifacts.comparison_df.to_csv(root / "reduced_ternopil_raion_benchmark_comparison.csv", index=False)
-    artifacts.parameter_df.to_csv(root / "reduced_ternopil_raion_benchmark_parameters.csv", index=False)
+    history_summary_df.to_csv(raion_dir / "reduced_raion_history_summary.csv", index=False)
+    artifacts.pilot_metrics.to_csv(raion_dir / "reduced_ternopil_raion_benchmark_metrics.csv", index=False)
+    artifacts.runtime_df.to_csv(raion_dir / "reduced_ternopil_raion_benchmark_runtime.csv", index=False)
+    artifacts.comparison_df.to_csv(raion_dir / "reduced_ternopil_raion_benchmark_comparison.csv", index=False)
+    artifacts.parameter_df.to_csv(raion_dir / "reduced_ternopil_raion_benchmark_parameters.csv", index=False)
 
     report = build_report(artifacts, history_summary_df)
-    (root / "REDUCED_TERNOPIL_RAION_BENCHMARK.md").write_text(report, encoding="utf-8")
+    (docs_dir / "REDUCED_TERNOPIL_RAION_BENCHMARK.md").write_text(report, encoding="utf-8")
 
     print("=== REDUCED TERNOPIL RAION BENCHMARK METRICS ===")
     print(artifacts.pilot_metrics.to_string(index=False))
@@ -93,12 +97,12 @@ The history window starts at `2024-01-01` and keeps the existing `30-minute` sna
 
 ## Artifacts
 
-- [reduced_raion_history_summary.csv](</C:/Users/md180/OneDrive/Документы/New project/reduced_raion_history_summary.csv>)
-- [reduced_ternopil_raion_benchmark_metrics.csv](</C:/Users/md180/OneDrive/Документы/New project/reduced_ternopil_raion_benchmark_metrics.csv>)
-- [reduced_ternopil_raion_benchmark_runtime.csv](</C:/Users/md180/OneDrive/Документы/New project/reduced_ternopil_raion_benchmark_runtime.csv>)
-- [reduced_ternopil_raion_benchmark_comparison.csv](</C:/Users/md180/OneDrive/Документы/New project/reduced_ternopil_raion_benchmark_comparison.csv>)
-- [reduced_ternopil_raion_benchmark_parameters.csv](</C:/Users/md180/OneDrive/Документы/New project/reduced_ternopil_raion_benchmark_parameters.csv>)
-- [REDUCED_TERNOPIL_RAION_BENCHMARK.md](</C:/Users/md180/OneDrive/Документы/New project/REDUCED_TERNOPIL_RAION_BENCHMARK.md>)
+- [reduced_raion_history_summary.csv](</C:/Users/md180/OneDrive/Документы/New project/outputs/raion_pilot/reduced_raion_history_summary.csv>)
+- [reduced_ternopil_raion_benchmark_metrics.csv](</C:/Users/md180/OneDrive/Документы/New project/outputs/raion_pilot/reduced_ternopil_raion_benchmark_metrics.csv>)
+- [reduced_ternopil_raion_benchmark_runtime.csv](</C:/Users/md180/OneDrive/Документы/New project/outputs/raion_pilot/reduced_ternopil_raion_benchmark_runtime.csv>)
+- [reduced_ternopil_raion_benchmark_comparison.csv](</C:/Users/md180/OneDrive/Документы/New project/outputs/raion_pilot/reduced_ternopil_raion_benchmark_comparison.csv>)
+- [reduced_ternopil_raion_benchmark_parameters.csv](</C:/Users/md180/OneDrive/Документы/New project/outputs/raion_pilot/reduced_ternopil_raion_benchmark_parameters.csv>)
+- [REDUCED_TERNOPIL_RAION_BENCHMARK.md](</C:/Users/md180/OneDrive/Документы/New project/docs/REDUCED_TERNOPIL_RAION_BENCHMARK.md>)
 """
 
 

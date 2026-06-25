@@ -50,8 +50,8 @@ Top 5 oblast risk scores for a new alert start in the next `3` hours:
 
 ## Artifacts
 
-- [VERSION_6_OPERATIONAL_LATEST.md](</C:/Users/md180/OneDrive/Документы/New project/VERSION_6_OPERATIONAL_LATEST.md>)
-- [version6_operational_latest_audit.csv](</C:/Users/md180/OneDrive/Документы/New project/version6_operational_latest_audit.csv>)
-- [version6_operational_latest_scores.csv](</C:/Users/md180/OneDrive/Документы/New project/version6_operational_latest_scores.csv>)
-- [version6_operational_feature_importance_top30.csv](</C:/Users/md180/OneDrive/Документы/New project/version6_operational_feature_importance_top30.csv>)
-- [version6_operational_latest_model.pkl](</C:/Users/md180/OneDrive/Документы/New project/version6_operational_latest_model.pkl>)
+- [VERSION_6_OPERATIONAL_LATEST.md](</C:/Users/md180/OneDrive/Документы/New project/docs/VERSION_6_OPERATIONAL_LATEST.md>)
+- [version6_operational_latest_audit.csv](</C:/Users/md180/OneDrive/Документы/New project/outputs/operational/version6_operational_latest_audit.csv>)
+- [version6_operational_latest_scores.csv](</C:/Users/md180/OneDrive/Документы/New project/outputs/operational/version6_operational_latest_scores.csv>)
+- [version6_operational_feature_importance_top30.csv](</C:/Users/md180/OneDrive/Документы/New project/outputs/operational/version6_operational_feature_importance_top30.csv>)
+- [version6_operational_latest_model.pkl](</C:/Users/md180/OneDrive/Документы/New project/outputs/operational/version6_operational_latest_model.pkl>)
